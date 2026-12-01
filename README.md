@@ -1,103 +1,70 @@
-Hi, my name is Vladimir. Welcome to my GitHub profile.
+# Hi, I’m Vladimir Izmalkov
 
-I'm a former software developer, now documentation engineer, passionate about docs-as-code and open source. I specialize in developer-oriented documentation.
+[![izmalk.com](https://img.shields.io/badge/Website-047857?style=flat-square)](https://izmalk.com/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-334155?style=flat-square)](https://izmalk.com/portfolio/)
+[![Public speaking](https://img.shields.io/badge/Public%20speaking-334155?style=flat-square)](https://izmalk.com/public-profile/)
+[![Work profile](https://img.shields.io/badge/Work%20profile-334155?style=flat-square)](https://izmalk.com/work-profile/)
 
-* Residence: United Kingdom 🇬🇧
-* Status: Fully employed
-* Current occupation: Technical Author III at Canonical
-* Offers: I'm not actively looking and will only consider offers with UK Skilled worker visa sponsorship
+I’m a UK-based documentation engineer and former software developer with 15+ years in IT. I enjoy getting complex open-source systems running, testing how they behave and investigating where things break. I turn what I learn into tutorials, guides and references for engineers who deploy, operate and troubleshoot those systems.
 
-## Contact
+I automate docs-as-code tools that run tutorial commands in clean environments and generate reference pages directly from source code. That helps teams catch broken instructions before publication, keep documentation accurate as the software changes and spend less time on manual checks and updates.
 
-Feel free to contact me via [LinkedIn](https://www.linkedin.com/in/vaizmalkov/) or [E-mail](mailto:job@izmalk.uk)
+## Tools and technologies
 
-## Work
+[![Git](https://img.shields.io/badge/Git-F05033?logo=git&logoColor=white)](https://izmalk.com/posts/git/)
+[![Sphinx](https://img.shields.io/badge/Sphinx-000000?logo=sphinx&logoColor=white)](https://izmalk.com/portfolio/ulwazi/)
+[![MyST Markdown](https://img.shields.io/badge/MyST%20Markdown-334155?logo=markdown&logoColor=white)](https://izmalk.com/portfolio/stat/)
+[![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)](https://izmalk.com/portfolio/release-notes-builder/)
+[![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?logo=githubactions&logoColor=white)](https://izmalk.com/portfolio/stat/)
+[![Juju](https://img.shields.io/badge/Juju-E95420)](https://izmalk.com/portfolio/charmed-kafka/)
 
-I work at Canonical in the Data platform team, with products like [Charmed Apache Spark](https://canonical.com/data/spark/what-is-spark) and [Charmed Apache Kafka](https://canonical.com/data/kafka/what-is-kafka).
+<details>
+<summary>More tools and technologies</summary>
 
-## Experience
+**Docs and publishing**<br>
+![Read the Docs](https://img.shields.io/badge/Read%20the%20Docs-8CA1AF?logo=readthedocs&logoColor=white)
+![MkDocs](https://img.shields.io/badge/MkDocs-526CFE?logo=materialformkdocs&logoColor=white)
+![Netlify](https://img.shields.io/badge/Netlify-000000?logo=netlify&logoColor=00C7B7)
+![ReadMe](https://img.shields.io/badge/ReadMe-018EF5?logo=readme&logoColor=white)
+[![Hugo](https://img.shields.io/badge/Hugo-000000?logo=hugo)](https://izmalk.com/posts/website-redesign/)
 
-I have a background in Academia, Cloud platforms, NoSQL DBMS, and education.
+**Platforms and data**<br>
+![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?logo=ubuntu&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?logo=kubernetes&logoColor=white)
+![OpenStack](https://img.shields.io/badge/OpenStack-F01742?logo=openstack&logoColor=white)
+![Apache Spark](https://img.shields.io/badge/Apache%20Spark-E25A1C?logo=apachespark&logoColor=white)
+![Apache Kafka](https://img.shields.io/badge/Apache%20Kafka-000000?logo=apachekafka&logoColor=white)
+[![OpenSearch](https://img.shields.io/badge/OpenSearch-005EB8?logo=opensearch&logoColor=white)](https://izmalk.com/portfolio/charmed-opensearch/)
+![Jupyter](https://img.shields.io/badge/Jupyter-FA0F00?logo=jupyter&logoColor=white)
 
-### Skills
+**Version control and editors**<br>
+![GitHub](https://img.shields.io/badge/GitHub-121011?logo=github&logoColor=white)
+![GitLab](https://img.shields.io/badge/GitLab-FC6D26?logo=gitlab&logoColor=white)
+![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ%20IDEA-000000?logo=intellijidea&logoColor=white)
+![Visual Studio Code](https://custom-icon-badges.demolab.com/badge/Visual%20Studio%20Code-0078D7?logo=vsc&logoColor=white)
+![Obsidian](https://img.shields.io/badge/Obsidian-483699?logo=obsidian&logoColor=white)
+![Sublime Text](https://img.shields.io/badge/Sublime%20Text-575757?logo=sublime-text&logoColor=white)
 
-The following are some of my skills that I was able to master badges for =D.
+**Collaboration**<br>
+![Confluence](https://img.shields.io/badge/Confluence-172B4D?logo=confluence&logoColor=white)
+![Jira](https://img.shields.io/badge/Jira-0052CC?logo=jira&logoColor=white)
+![Asana](https://img.shields.io/badge/Asana-F06A6A?logo=asana&logoColor=white)
+![Zoom](https://img.shields.io/badge/Zoom-2D8CFF?logo=zoom&logoColor=white)
+![Google Meet](https://img.shields.io/badge/Google%20Meet-00897B?logo=google-meet&logoColor=white)
+![Telegram](https://img.shields.io/badge/Telegram-2CA5E0?logo=telegram&logoColor=white)
+![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?logo=whatsapp&logoColor=white)
+![Discord](https://img.shields.io/badge/Discord-5865F2?logo=discord&logoColor=white)
 
-#### Platforms
+**Learning**<br>
+![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?logo=kaggle&logoColor=white)
+![LinkedIn Learning](https://custom-icon-badges.demolab.com/badge/LinkedIn%20Learning-0A66C2?logo=linkedin-white&logoColor=white)
 
-<p>
-  <img src="https://img.shields.io/badge/Ubuntu-E95420?logo=ubuntu&logoColor=white"/>
-  <img src="https://img.shields.io/badge/kubernetes-%23326ce5.svg?logo=kubernetes&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Openstack-%23f01742.svg?logo=openstack&logoColor=white"/>
+</details>
 
-</p>
+## Mentorship and community
 
-#### Version control systems
+I lead the [ISTC London Area Group](https://istc.org.uk/our-community/area-groups-2/) and offer [free mentorship](https://izmalk.com/mentorship/) for technical writers through [ADPList](https://adplist.org/mentors/vladimir). The most popular topics are career development, docs-as-code and AI-assisted writing.
 
-<p>
-  <img src="https://img.shields.io/badge/git%20-%23F05033.svg?&logo=git&logoColor=white"/>
-  <img src="https://img.shields.io/badge/GitHub-%23121011.svg?logo=github&logoColor=white"/>
-  <img src="https://img.shields.io/badge/GitLab-FC6D26?logo=gitlab&logoColor=fff"/>
-  <img src="https://img.shields.io/badge/IntelliJIDEA-000000.svg?logo=intellij-idea&logoColor=white"/>
+You can reach me by [email](mailto:job@izmalk.uk) or on [LinkedIn](https://www.linkedin.com/in/vaizmalkov/).
 
-</p>
-
-#### IDEs and editors
-
-<p>
-  <img src="https://img.shields.io/badge/Obsidian-%23483699.svg?&logo=obsidian&logoColor=white"/>
-  <img src="https://custom-icon-badges.demolab.com/badge/Visual%20Studio%20Code-0078d7.svg?logo=vsc&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Sublime%20Text-%23575757.svg?logo=sublime-text&logoColor=important"/>
-
-</p>
-
-#### Docs as code
-
-<p>
-  <img src="https://img.shields.io/badge/Confluence-172B4D?logo=confluence&logoColor=fff"/>
-  <img src="https://img.shields.io/badge/Read%20the%20Docs-8CA1AF?logo=readthedocs&logoColor=fff"/>
-  <img src="https://img.shields.io/badge/Sphinx-000?logo=sphinx&logoColor=fff"/>
-  <img src="https://img.shields.io/badge/MkDocs-526CFE?logo=materialformkdocs&logoColor=fff"/>
-  <img src="https://img.shields.io/badge/Netlify-%23000000.svg?logo=netlify&logoColor=#00C7B7"/>
-  <img src="https://img.shields.io/badge/ReadMe-018EF5?logo=readme&logoColor=fff"/>
-  <img src="https://img.shields.io/badge/Hugo-black.svg?logo=Hugo"/>
-
-</p>
-
-#### Management
-
-<p>
-  <img src="https://img.shields.io/badge/Jira-0052CC?logo=jira&logoColor=fff"/>
-  <img src="https://img.shields.io/badge/Asana-F06A6A?logo=asana&logoColor=fff"/>
-  <img src="https://img.shields.io/badge/Zoom-2D8CFF?logo=zoom&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Google%20Meet-00897B?logo=google-meet&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Telegram-2CA5E0?logo=telegram&logoColor=white"/>
-  <img src="https://img.shields.io/badge/WhatsApp-25D366?logo=whatsapp&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Discord-%235865F2.svg?logo=discord&logoColor=white"/>
-  
-</p>
-
-#### Data processing
-
-<p>
-  <img src="https://img.shields.io/badge/Apache%20Spark-E25A1C?logo=apachespark&logoColor=fff"/>
-  <img src="https://img.shields.io/badge/Apache%20Kafka-000?logo=apachekafka"/>
-  <img src="https://img.shields.io/badge/jupyter-%23FA0F00.svg?logo=jupyter&logoColor=white"/>
-  
-</p>
-
-#### Education
-
-<p>
-  <img src="https://img.shields.io/badge/Kaggle-20BEFF?logo=kaggle&logoColor=fff"/>
-  <img src="https://custom-icon-badges.demolab.com/badge/LinkedIn%20Learning-0A66C2?logo=linkedin-white&logoColor=fff"/>
-  
-</p>
-
-## Extra activities
-
-- Mentoring on ADPlist -- [Profile link](https://adplist.org/mentors/vladimir) -- I was awarded as Top 50 mentor twice: [1](https://adplist.org/community-certifications/top50-dec-2024-content-creation-d9500c), [2](https://adplist.org/community-certifications/top50-mar-2025-content-creation-d9500c) 
-- Full member of Institue of Scientific and Technical Communication ([ISTC](https://istc.org.uk/)). I'm also leading the ISTC London area group, with regular meetings online and offline at the Southbank Centre. Join our [WhatsApp channel](https://chat.whatsapp.com/IrevevR622G0hGEySqazkg) to chat.
-
-Visitor counter: ![](https://komarev.com/ghpvc/?username=izmalk&color=green)  
-Last reset due to counter update: 05 October 2025.
+![Profile views](https://komarev.com/ghpvc/?username=izmalk&color=green) · Last reset 5 October 2025
