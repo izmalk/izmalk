@@ -9,6 +9,10 @@ I’m a UK-based documentation engineer and former software developer with 15+ y
 
 I automate docs-as-code tools that run tutorial commands in clean environments and generate reference pages directly from source code. That helps teams catch broken instructions before publication, keep documentation accurate as the software changes and spend less time on manual checks and updates.
 
+> **Technical Author III at Canonical** · United Kingdom 🇬🇧 · Fully employed
+>
+> I’m not actively looking and will only consider offers that include **UK Skilled Worker visa sponsorship**.
+
 ## Tools and technologies
 
 [![Git](https://img.shields.io/badge/Git-F05033?logo=git&logoColor=white)](https://izmalk.com/posts/git/)
